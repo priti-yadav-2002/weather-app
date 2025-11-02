@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherSphere | Your Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>WeatherSphere</h1>
+            <p>Check the weather in any city</p>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <input type="text" id="city-input" placeholder="Enter city name...">
+                <button id="search-btn">Get Weather</button>
+            </div>
+
+            <div class="weather-card" id="weather-card" style="display: none;">
+                <h2 id="city-name">City Name</h2>
+                <div class="temp" id="temperature">--°C</div>
+                <div class="description" id="weather-description">--</div>
+                <div class="details">
+                    <p>Humidity: <span id="humidity">--</span>%</p>
+                    <p>Wind Speed: <span id="wind-speed">--</span> m/s</p>
+                </div>
+            </div>
+
+            <div class="error-message" id="error-message" style="display: none;">
+                City not found. Please try again.
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
